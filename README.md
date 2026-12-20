@@ -1,31 +1,6 @@
 <h1 align="center">Gabriel (csh32)</h1>
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=javascript" alt="javascript" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=typescript" alt="typescript" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=python" alt="python" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=html5" alt="html5" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=css3" alt="css3" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=markdown&color=%233b82f6" alt="markdown" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=git" alt="git" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=nodejs" alt="nodejs" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=react" alt="react" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=bootstrap" alt="bootstrap" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=npm" alt="npm" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=ubuntu" alt="ubuntu" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=android" alt="android" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=linux" alt="linux" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=nextjs&color=%233b82f6" alt="nextjs" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=tailwindcss" alt="tailwindcss" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=vite" alt="vite" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=svelte" alt="svelte" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=mongodb" alt="mongodb" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=postgresql" alt="postgresql" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=redis" alt="redis" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=express&color=%2310b981" alt="express" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=vscode" alt="vscode" />
-<img align="left" src="https://www.readmecodegen.com/api/social-icon?name=github&color=%233b82f6" alt="github" />   
-<img align="left" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c%23.png" width="48" />
-<img align="left" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/_net_core.png" width="48" />
-<img align="left" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/bash.png" width="48" />
-<img align="left" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/vercel.png" width="48" />
-<img align="left" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/cloudflare.png" width="48" />
-<img align="left" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/linux_mint.png" width="48" />   
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,ts,py,html,css,md,git,nodejs,react,bootstrap,npm,ubuntu,android,linux,nextjs,tailwind,vite,svelte,mongodb,postgres,redis,express,vscode,github,cs,dotnet,bash,vercel,cloudflare,mint,bun,debian,discordjs,pnpm,solidjs,svg,vue" />
+  </a>
+</p>   
